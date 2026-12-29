@@ -44,4 +44,9 @@ Les projets réalisés en équipe et les ressources de démonstration nécessite
 
 **En apprentissage :** React, TypeScript et Node.js.
 
-Je privilégie une approche structurée : compréhension du besoin, développement, validation et documentation. Mon portfolio professionnel est en préparation.
+Je privilégie une approche structurée : compréhension du besoin, développement, validation et documentation. Consultez mon [portfolio professionnel](https://ff-heni22.github.io/portfolio/).
+
+## Contact professionnel
+
+- Portfolio : [ff-heni22.github.io/portfolio](https://ff-heni22.github.io/portfolio/)
+- Courriel : [contact.faroukheni@gmail.com](mailto:contact.faroukheni@gmail.com)
